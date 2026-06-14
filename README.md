@@ -69,9 +69,9 @@ I'm passionate about solving real-world problems using data science and machine 
 
 ## 📞 Get In Touch
 
-- **LinkedIn:** [Add your LinkedIn URL later]
-- **Email:** [Add your email]
-- **Twitter:** [Add if you have]
+- **LinkedIn:*https://www.linkedin.com/in/aayush-shahi-219a901ab/* 
+- **Email:** [aayushshai178@gmail.com]
+
 
 ---
 
